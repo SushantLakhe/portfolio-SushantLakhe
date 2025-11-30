@@ -3,47 +3,79 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Portfolio</title>
+  <title>Sushant Lakhe | Portfolio</title>
   <link rel="stylesheet" href="Css/style.css">
-  
 </head>
 <body>
-  <header>
-    <h2>Portfolio</h2>
-  </header>
 
-  <nav>
-    <a href="#about">About</a>
-    <a href="#projects">Projects</a>
-    <a href="#contact">Contact</a>
-  </nav>
+<!-- Navbar -->
+<nav class="navbar">
+  <h2 class="logo">Sushant Lakhe</h2>
+  <ul>
+    <li><a href="#about">About</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
 
-  <img src="image/anotherbird.jpeg" alt="Portfolio Image" class="hero-img">
+<!-- Hero Section -->
+<header class="hero">
+  <video autoplay muted loop class="hero-video">
+    <source src="image/NORWAY.mp4" type="video/mp4">
+  </video>
 
-  <section id="about">
-    <h3>Introduction</h3>
-    <p>Birds are a diverse and fascinating class of vertebrates, the Aves, uniquely characterized by the presence of feathers. As warm-blooded animals, they possess a high metabolic rate, a four-chambered heart, and a sophisticated respiratory system...</p>
+  <div class="hero-content">
+    <img src="image/rap.jpg" class="profile-pic">
+    <h1>Welcome to My Portfolio</h1>
+    <p>Developer | Learner | Creator</p>
+  </div>
+</header>
 
-    <h3>About</h3>
-    <p>The mechanics of bird flight are a wonder of natural engineering, involving a complex interplay of physical forces and specialized adaptations...</p>
-  </section>
+<!-- About Section -->
+<section id="about" class="section">
+  <h2>About Me</h2>
+  <p>
+    I am a passionate learner and developer who enjoys creating clean, simple, 
+    and functional applications. I love experimenting with new technologies 
+    and building projects that solve real-world problems.
+  </p>
+</section>
 
-  <section id="projects">
-    <h3>Projects</h3>
-    <p>Bird diets are incredibly varied, reflecting a wide range of ecological niches...</p>
-  </section>
+<!-- Skills Section -->
+<section id="skills" class="section">
+  <h2>My Skills</h2>
 
-  <section id="contact">
-    <h3>Contact Me</h3>
+  <div class="skills-container">
+    <div class="skill">HTML</div>
+    <div class="skill">CSS</div>
+    <div class="skill">JavaScript</div>
+  </div>
+</section>
 
-    <form>
-      <input type="text" name="name" placeholder="Your Name" required>
-      <input type="email" name="email" placeholder="Your Email" required>
-      <input type="text" name="number" placeholder="Your Number" required>
-      <textarea name="message" rows="4" placeholder="Your Message" required></textarea>
-      <button type="submit">Submit</button>
-    </form>
-  </section>
 
+<!-- Projects Section -->
+<section id="projects" class="section">
+  <h2>Projects</h2>
+  <div class="project-list">
+    <a href="#" class="project-item">Calculator</a>
+    <a href="#" class="project-item">Weather Forecast App</a>
+    <a href="#" class="project-item">Portfolio Website</a>
+  </div>
+</section>
+
+<!-- Contact Section -->
+<section id="contact" class="section">
+  <h2>Contact Me</h2>
+  <form class="contact-form">
+    <input type="text" placeholder="Your Name" id="name">
+    <input type="email" placeholder="Your Email" id="email">
+    <textarea placeholder="Your Message" id="message"></textarea>
+    <button type="button" onclick="sendMessage()">Send</button>
+  </form>
+
+  <div id="form-message"></div>
+</section>
+
+<script src="script.js"></script>
 </body>
 </html>
